@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Herramientas / tests
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# OS / editor (opcional)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
